@@ -1,0 +1,7 @@
+{
+  "campaign_name": "Automation Campaign",
+  "channel": "Email",
+  "audience": "Trial users",
+  "send_mode": "Send now",
+  "message": "This campaign was created using Playwright Automation."
+}

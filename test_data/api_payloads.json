@@ -1,0 +1,21 @@
+{
+    "create_campaign": {
+        "name": "API Automation Campaign",
+        "channel": "Email",
+        "audienceSegment": "trial-users",
+        "sendMode": "now",
+        "scheduledAt": "",
+        "message": "Campaign created through API automation."
+    },
+
+    "estimate_audience": {
+        "audienceSegment": "trial-users",
+        "channel": "Email"
+    },
+
+    "launch_campaign": {
+        "campaignId": "cmp-1001"
+    },
+
+    "reset_workspace": {}
+}
